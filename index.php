@@ -295,7 +295,6 @@ foreach ($members as $member) {
                 <input type="password" name="password" placeholder="Введите пароль" required>
                 <button type="submit" class="btn btn-primary" style="width:100%; margin-top:16px;">Войти</button>
             </form>
-            <p style="margin-top:16px; color:#94a3b8; font-size:0.9rem; text-align:center;">Пароль: <strong>kvnmaster2026</strong></p>
         </div>
     </div>
 
